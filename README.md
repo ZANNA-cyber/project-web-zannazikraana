@@ -6,7 +6,8 @@ CinePaws Tix adalah aplikasi berbasis web yang dirancang untuk mensimulasikan pl
 ---
 
 ## 👥 Informasi Pengembang
-* **Nama:** Zanna Zikra Ana  
+* **Nama:** Zanna Zikraana
+* **NPM :** 2408107010094  
 * **Repository:** [project-web-zannazikraana](https://github.com/ZANNA-cyber/project-web-zannazikraana)  
 
 ---
